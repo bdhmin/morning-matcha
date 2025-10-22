@@ -1,0 +1,77 @@
+# Your personal interests and preferences for content curation
+
+interests:
+  # Topics you care about
+  topics:
+    - artificial intelligence
+    - machine learning
+    - web development
+    - startups
+    - productivity
+    - design
+    - climate tech
+
+  # Keywords that indicate relevance (weighted)
+  keywords:
+    high_priority: # Weight: 3x
+      - breakthrough
+      - novel approach
+      - research paper
+      - deep dive
+      - comprehensive guide
+
+    medium_priority: # Weight: 2x
+      - tutorial
+      - analysis
+      - comparison
+      - review
+
+    low_priority: # Weight: 1x
+      - news
+      - update
+      - announcement
+
+  # Topics/keywords to avoid
+  exclude:
+    - celebrity gossip
+    - sports
+    - cryptocurrency prices
+    - clickbait
+
+# Sources to crawl
+sources:
+  # Tech news & blogs
+  - url: https://news.ycombinator.com
+    type: aggregator
+    selector: .storylink
+    frequency: daily
+
+  - url: https://lobste.rs
+    type: aggregator
+    selector: .u-url
+    frequency: daily
+
+  # Add your favorite blogs, subreddits, etc.
+  # - url: https://reddit.com/r/MachineLearning
+  #   type: reddit
+  #   frequency: daily
+
+  # - url: https://arxiv.org/list/cs.AI/recent
+  #   type: arxiv
+  #   frequency: daily
+
+# AI curation settings
+curation:
+  # Minimum relevance score (0-100) to show content
+  min_relevance_score: 60
+
+  # Maximum articles per day
+  max_articles_per_day: 25
+
+  # Generate summaries
+  generate_summaries: true
+  summary_length: 3-5 sentences
+
+  # Extract key takeaways
+  extract_takeaways: true
+  max_takeaways: 3
